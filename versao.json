@@ -1,0 +1,9 @@
+{
+ "version": "1.0.5",
+ "build": 104,
+ "pak": "https://github.com/EdilsonAragao/startcast/raw/HEAD/app.pak",
+ "notes": "Musicas direto do HD, logo da radio, janela maximizada",
+ "exeBuild": 4,
+ "setup": "https://github.com/EdilsonAragao/startcast/raw/HEAD/StartCast_Instalador.exe",
+ "setupSig": "f71484d37843b2eccb14444778f1826ae98eb7aee01f36835e21cbcea305a6199d0ac2ca3abb6438cc0cfc5c559b0bedbb48d926ec03c0bb621032aed2a5160f"
+}
