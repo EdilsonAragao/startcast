@@ -1,9 +1,9 @@
 {
- "version": "1.0.5",
- "build": 104,
+ "version": "1.0.6",
+ "build": 105,
  "pak": "https://github.com/EdilsonAragao/startcast/raw/HEAD/app.pak",
- "notes": "Musicas direto do HD, logo da radio, janela maximizada",
+ "notes": "Presets de brilho no DSP, VU da mesa no topo, NO AR em cada deck e VUs dos decks seguindo a mesa (opção nas Configurações).",
  "exeBuild": 4,
  "setup": "https://github.com/EdilsonAragao/startcast/raw/HEAD/StartCast_Instalador.exe",
- "setupSig": "f71484d37843b2eccb14444778f1826ae98eb7aee01f36835e21cbcea305a6199d0ac2ca3abb6438cc0cfc5c559b0bedbb48d926ec03c0bb621032aed2a5160f"
+ "setupSig": "2d41728dade5e0a798350ead17e3c940be84a4cb439b6091c4c016a0580a076bf62fc97e1cbe8f1548f913dbe826a8616c8a2f21a1fedb49336851f20a278f0c"
 }
