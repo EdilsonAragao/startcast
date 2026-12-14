@@ -1,9 +1,9 @@
 {
- "version": "1.0.7",
- "build": 106,
+ "version": "1.0.8",
+ "build": 107,
  "pak": "https://github.com/EdilsonAragao/startcast/raw/HEAD/app.pak",
- "notes": "Quadro do VU da mesa aparece no topo das Configurações assim que o gerenciador abre.",
+ "notes": "VU dos decks responde mais rápido ao fader da mesa; a mesa é encontrada sozinha (lista só aparece se não achar).",
  "exeBuild": 4,
  "setup": "https://github.com/EdilsonAragao/startcast/raw/HEAD/StartCast_Instalador.exe",
- "setupSig": "f0a82295eff13039b1014ab681094aa94e4c5d217b1928b87968eee71a6cd33c343dd836c3f0255bf5017c24424268d1f7ab68cf1f00dacc80924930dbb6600f"
+ "setupSig": "9ac769ac51bfe37799c15f560489839657d0edf7fbb6e91fb53d01c739e52b74448d8780c38e36650add5ab4c268bd809e79ae0f4e6e837f4fe70d8d3d83400e"
 }
