@@ -1,9 +1,9 @@
 {
- "version": "1.0.9",
- "build": 108,
+ "version": "1.1.0",
+ "build": 109,
  "pak": "https://github.com/EdilsonAragao/startcast/raw/HEAD/app.pak",
- "notes": "Correções: deck sem som (fades travados e placa adormecida), músicas repetidas, DJ só com músicas.",
+ "notes": "Motor dos decks refeito: um motor só, rodízio A-B-C sem embolar, pausa não pula deck, desligar o automático não para a música, sem repetir música. VU do topo só aparece quando ligado.",
  "exeBuild": 4,
  "setup": "https://github.com/EdilsonAragao/startcast/raw/HEAD/StartCast_Instalador.exe",
- "setupSig": "449360fe4e08eba9e11a7a2b52f0106b2f8f4ae732e49fe8ab4dca9d19c37254be0694db350f72189e8da5003d5eb8b130fb7f0e46997d6ba9d7dd2ee5521800"
+ "setupSig": "d5e6dcee60087ab70bb974dba8f70498b06e4b3f6f099c4fed9ddb8a82472662e88f532231b89b68f2dc190d40c9f05b6a94ccc328e6da6243b3a395096e070a"
 }
