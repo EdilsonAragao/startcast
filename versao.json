@@ -1,9 +1,9 @@
 {
- "version": "1.1.0",
- "build": 109,
+ "version": "1.1.1",
+ "build": 110,
  "pak": "https://github.com/EdilsonAragao/startcast/raw/HEAD/app.pak",
- "notes": "Motor dos decks refeito: um motor só, rodízio A-B-C sem embolar, pausa não pula deck, desligar o automático não para a música, sem repetir música. VU do topo só aparece quando ligado.",
- "exeBuild": 4,
+ "notes": "Botão automático acende só um; nunca duas vinhetas seguidas; clique de adiantar em cima da linha; ✕ de apagar funciona no primeiro clique; janela do tamanho da tela.",
+ "exeBuild": 5,
  "setup": "https://github.com/EdilsonAragao/startcast/raw/HEAD/StartCast_Instalador.exe",
- "setupSig": "d5e6dcee60087ab70bb974dba8f70498b06e4b3f6f099c4fed9ddb8a82472662e88f532231b89b68f2dc190d40c9f05b6a94ccc328e6da6243b3a395096e070a"
+ "setupSig": "1d19f5537653223ba20190447b0499ce8de4ee8030a5e027d9dcd47891f9e0007260a96393567a2d3ac204368463efcabb249f6629d57cc781bba2b115952b03"
 }
