@@ -1,9 +1,9 @@
 {
- "version": "1.0.8",
- "build": 107,
+ "version": "1.0.9",
+ "build": 108,
  "pak": "https://github.com/EdilsonAragao/startcast/raw/HEAD/app.pak",
- "notes": "VU dos decks responde mais rápido ao fader da mesa; a mesa é encontrada sozinha (lista só aparece se não achar).",
+ "notes": "Correções: deck sem som (fades travados e placa adormecida), músicas repetidas, DJ só com músicas.",
  "exeBuild": 4,
  "setup": "https://github.com/EdilsonAragao/startcast/raw/HEAD/StartCast_Instalador.exe",
- "setupSig": "9ac769ac51bfe37799c15f560489839657d0edf7fbb6e91fb53d01c739e52b74448d8780c38e36650add5ab4c268bd809e79ae0f4e6e837f4fe70d8d3d83400e"
+ "setupSig": "449360fe4e08eba9e11a7a2b52f0106b2f8f4ae732e49fe8ab4dca9d19c37254be0694db350f72189e8da5003d5eb8b130fb7f0e46997d6ba9d7dd2ee5521800"
 }
