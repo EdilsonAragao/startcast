@@ -1,9 +1,9 @@
 {
- "version": "1.1.2",
- "build": 111,
+ "version": "1.1.3",
+ "build": 112,
  "pak": "https://github.com/EdilsonAragao/startcast/raw/HEAD/app.pak",
- "notes": "Barra de progresso fica na botoneira; horário da retransmissão salva mesmo sem dia marcado; aviso do DJ inteligente volta a piscar.",
+ "notes": "Botoneira: tamanho em colunas x linhas (em Perfis), nome Botoneiras, música dos decks baixa sozinha quando toca a botoneira e quadradinho para com fade.",
  "exeBuild": 5,
  "setup": "https://github.com/EdilsonAragao/startcast/raw/HEAD/StartCast_Instalador.exe",
- "setupSig": "e9dfb69d9ec0ad254e7cb9e3fff5a4ed813e12ee1afaf132d860b54b32b01fc48568a8bfcd4b798d5889b17292be5d2c83a34c4e399932eeb215d331312f6403"
+ "setupSig": "6e5c728becb0c0c674d53b3850665a47c74abec7133be4c5e11de7c578d33c17a28d122d6f08e41ee6f7087621fddf79162d5619e792cb12617a20e6bad9ce0c"
 }
