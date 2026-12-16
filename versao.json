@@ -1,9 +1,9 @@
 {
- "version": "1.1.1",
- "build": 110,
+ "version": "1.1.2",
+ "build": 111,
  "pak": "https://github.com/EdilsonAragao/startcast/raw/HEAD/app.pak",
- "notes": "Botão automático acende só um; nunca duas vinhetas seguidas; clique de adiantar em cima da linha; ✕ de apagar funciona no primeiro clique; janela do tamanho da tela.",
+ "notes": "Barra de progresso fica na botoneira; horário da retransmissão salva mesmo sem dia marcado; aviso do DJ inteligente volta a piscar.",
  "exeBuild": 5,
  "setup": "https://github.com/EdilsonAragao/startcast/raw/HEAD/StartCast_Instalador.exe",
- "setupSig": "1d19f5537653223ba20190447b0499ce8de4ee8030a5e027d9dcd47891f9e0007260a96393567a2d3ac204368463efcabb249f6629d57cc781bba2b115952b03"
+ "setupSig": "e9dfb69d9ec0ad254e7cb9e3fff5a4ed813e12ee1afaf132d860b54b32b01fc48568a8bfcd4b798d5889b17292be5d2c83a34c4e399932eeb215d331312f6403"
 }
