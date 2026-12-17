@@ -1,9 +1,9 @@
 {
- "version": "1.1.3",
- "build": 112,
+ "version": "1.1.4",
+ "build": 113,
  "pak": "https://github.com/EdilsonAragao/startcast/raw/HEAD/app.pak",
- "notes": "Botoneira: tamanho em colunas x linhas (em Perfis), nome Botoneiras, música dos decks baixa sozinha quando toca a botoneira e quadradinho para com fade.",
+ "notes": "Janela Perfis pode ser arrastada; quadradinhos novos da botoneira já vêm coloridos.",
  "exeBuild": 5,
  "setup": "https://github.com/EdilsonAragao/startcast/raw/HEAD/StartCast_Instalador.exe",
- "setupSig": "6e5c728becb0c0c674d53b3850665a47c74abec7133be4c5e11de7c578d33c17a28d122d6f08e41ee6f7087621fddf79162d5619e792cb12617a20e6bad9ce0c"
+ "setupSig": "707b9e63411337054533bb175d2f4380cecdfcc3ffa131e25a3448d89a968b795c6bb874d05eb276bb24b87c7ba02278b158fc8a867ff614dd7facf57de7ad09"
 }
