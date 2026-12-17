@@ -1,9 +1,9 @@
 {
- "version": "1.1.4",
- "build": 113,
+ "version": "1.1.5",
+ "build": 114,
  "pak": "https://github.com/EdilsonAragao/startcast/raw/HEAD/app.pak",
- "notes": "Janela Perfis pode ser arrastada; quadradinhos novos da botoneira já vêm coloridos.",
+ "notes": "Perfil novo de botoneira começa vazio; cada perfil guarda só os seus áudios.",
  "exeBuild": 5,
  "setup": "https://github.com/EdilsonAragao/startcast/raw/HEAD/StartCast_Instalador.exe",
- "setupSig": "707b9e63411337054533bb175d2f4380cecdfcc3ffa131e25a3448d89a968b795c6bb874d05eb276bb24b87c7ba02278b158fc8a867ff614dd7facf57de7ad09"
+ "setupSig": "f8b7636b31e77c395ce9550c77c73fdd146ac2093369d026c7d76904cd774cef8f01589b72161981ef6f1eeb845db153bed2cee70416c788fedad21e056efa08"
 }
