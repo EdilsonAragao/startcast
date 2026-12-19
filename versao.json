@@ -1,9 +1,9 @@
 {
- "version": "1.2.3",
- "build": 118,
+ "version": "1.2.4",
+ "build": 119,
  "pak": "https://github.com/EdilsonAragao/startcast/raw/HEAD/app.pak",
- "notes": "Janela do Break: a linha do break pisca em vermelho, barra igual à da botoneira, Entrar agora no próprio botão; Programação Comercial com Buscar no computador.",
+ "notes": "Programação Comercial: botão 📂 Buscar em cada horário da lista, para escolher os áudios no computador.",
  "exeBuild": 5,
  "setup": "https://github.com/EdilsonAragao/startcast/raw/HEAD/StartCast_Instalador.exe",
- "setupSig": "c58ed1be80749c0fc0742b8f3e86381841ee73720cfd081fad9b08e53b7b5be9295cfe0658b727d68ca360695ae401ed96eaa11ae7ec59ccd03ac58350a02703"
+ "setupSig": "89ff4a2762f87fc77856f6d0d339c29682d8f2aea6c43ad73c736c55a77757a8cd9883715fa74196b6d1580854e8abffbd8bf15c6bce6fb28e336ff924eab303"
 }
