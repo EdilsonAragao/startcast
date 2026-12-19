@@ -1,9 +1,9 @@
 {
- "version": "1.2.6",
- "build": 121,
+ "version": "1.2.7",
+ "build": 122,
  "pak": "https://github.com/EdilsonAragao/startcast/raw/HEAD/app.pak",
- "notes": "Break: a coluna Tipo mostra o nome da pasta de onde o áudio veio (COMERCIAL, SPOT...).",
- "exeBuild": 7,
+ "notes": "Programação Comercial: o áudio arrastado aparece na hora. Janelas separadas não abrem mais pequenininhas.",
+ "exeBuild": 8,
  "setup": "https://github.com/EdilsonAragao/startcast/raw/HEAD/StartCast_Instalador.exe",
- "setupSig": "bd63a0333ac6f8ddfa061d0bc3ece72528a047d33251652c71aa670ca91f20e77bca644a52970bb05b2412e15742a044dd334261c41ba8041a2a4f6de5dd8904"
+ "setupSig": "41672f2e984c2dbdc93e488130532100da33ba33ea5cb7af8ec5126c8dd38eb420fb6a10c8a21ee3844b6209c3b1df79a6b77f3f68c176338d27218d8edc4805"
 }
