@@ -1,9 +1,9 @@
 {
- "version": "1.2.1",
- "build": 116,
+ "version": "1.2.2",
+ "build": 117,
  "pak": "https://github.com/EdilsonAragao/startcast/raw/HEAD/app.pak",
- "notes": "Janela do Break com as cores da skin e o Automático/Manual; Programação Comercial em botão próprio nas Configurações (sai da tela principal).",
+ "notes": "Janela do Break: alerta piscando antes do break, Tocar break agora com Entrar agora; Programação Comercial só para montar.",
  "exeBuild": 5,
  "setup": "https://github.com/EdilsonAragao/startcast/raw/HEAD/StartCast_Instalador.exe",
- "setupSig": "437a526fc9d4546931ba8a764c56f2e978a3b9c7243793200e0b525c4b6233c93f73d843df3c6f7fab43ac709484214d4359dc1e0dc09a225017c36d14f3a50e"
+ "setupSig": "76cda7839cf49c1094cb9e63fdc8ab25b520b9226b72ecbe2ee8b1004ef22688b21cb2807e1d1ac00bccb6fa75d62f0a35753aee9a8cc6917a5ab035bf90c501"
 }
