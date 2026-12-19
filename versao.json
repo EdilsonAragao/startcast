@@ -1,9 +1,9 @@
 {
- "version": "1.2.2",
- "build": 117,
+ "version": "1.2.3",
+ "build": 118,
  "pak": "https://github.com/EdilsonAragao/startcast/raw/HEAD/app.pak",
- "notes": "Janela do Break: alerta piscando antes do break, Tocar break agora com Entrar agora; Programação Comercial só para montar.",
+ "notes": "Janela do Break: a linha do break pisca em vermelho, barra igual à da botoneira, Entrar agora no próprio botão; Programação Comercial com Buscar no computador.",
  "exeBuild": 5,
  "setup": "https://github.com/EdilsonAragao/startcast/raw/HEAD/StartCast_Instalador.exe",
- "setupSig": "76cda7839cf49c1094cb9e63fdc8ab25b520b9226b72ecbe2ee8b1004ef22688b21cb2807e1d1ac00bccb6fa75d62f0a35753aee9a8cc6917a5ab035bf90c501"
+ "setupSig": "c58ed1be80749c0fc0742b8f3e86381841ee73720cfd081fad9b08e53b7b5be9295cfe0658b727d68ca360695ae401ed96eaa11ae7ec59ccd03ac58350a02703"
 }
