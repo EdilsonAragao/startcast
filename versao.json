@@ -1,9 +1,9 @@
 {
- "version": "1.1.5",
- "build": 114,
+ "version": "1.2.0",
+ "build": 115,
  "pak": "https://github.com/EdilsonAragao/startcast/raw/HEAD/app.pak",
- "notes": "Perfil novo de botoneira começa vazio; cada perfil guarda só os seus áudios.",
+ "notes": "Nova janela do Break Comercial (separada, para outra tela): breaks do dia, conteúdo, progresso, Tocar break agora e Parar break.",
  "exeBuild": 5,
  "setup": "https://github.com/EdilsonAragao/startcast/raw/HEAD/StartCast_Instalador.exe",
- "setupSig": "f8b7636b31e77c395ce9550c77c73fdd146ac2093369d026c7d76904cd774cef8f01589b72161981ef6f1eeb845db153bed2cee70416c788fedad21e056efa08"
+ "setupSig": "813b6a111da3ab4a91546d00d2893b1528edc760b056638ee8e6392f7a4d67259d97ecbb46fc0b9965774278f7faf0df6fe68667a3f4115a73d47ea891ac770d"
 }
