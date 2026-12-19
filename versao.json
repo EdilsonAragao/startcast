@@ -1,9 +1,9 @@
 {
- "version": "1.2.0",
- "build": 115,
+ "version": "1.2.1",
+ "build": 116,
  "pak": "https://github.com/EdilsonAragao/startcast/raw/HEAD/app.pak",
- "notes": "Nova janela do Break Comercial (separada, para outra tela): breaks do dia, conteúdo, progresso, Tocar break agora e Parar break.",
+ "notes": "Janela do Break com as cores da skin e o Automático/Manual; Programação Comercial em botão próprio nas Configurações (sai da tela principal).",
  "exeBuild": 5,
  "setup": "https://github.com/EdilsonAragao/startcast/raw/HEAD/StartCast_Instalador.exe",
- "setupSig": "813b6a111da3ab4a91546d00d2893b1528edc760b056638ee8e6392f7a4d67259d97ecbb46fc0b9965774278f7faf0df6fe68667a3f4115a73d47ea891ac770d"
+ "setupSig": "437a526fc9d4546931ba8a764c56f2e978a3b9c7243793200e0b525c4b6233c93f73d843df3c6f7fab43ac709484214d4359dc1e0dc09a225017c36d14f3a50e"
 }
