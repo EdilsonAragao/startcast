@@ -1,9 +1,9 @@
 {
- "version": "1.3.0",
- "build": 123,
+ "version": "1.3.2",
+ "build": 125,
  "pak": "https://github.com/EdilsonAragao/startcast/raw/HEAD/app.pak",
- "notes": "Barras de ondas no topo (no lugar do VU da mesa), skin nova Estúdio Petróleo e ícone novo do Start Cast.",
+ "notes": "Músicas Executadas volta a mostrar só as músicas (sem a etiqueta da pasta).",
  "exeBuild": 9,
  "setup": "https://github.com/EdilsonAragao/startcast/raw/HEAD/StartCast_Instalador.exe",
- "setupSig": "fb5c131f1a0ee2e9e6c1b487b7296f9ad9c626c8fcb80e3d65fae344fbbca3848c6a7dafd84a0551641e6ab61070c6dd7c7fd08ee4f5443ef170c95a6db10103"
+ "setupSig": "66ff38891222747c9f908a32abaf6b1e12021bc5a2e54dbe7874060d6a2e79e42832ca14f3276138cae021fc1666d8ea7017bf58db47132ca723ec1ac0ded00b"
 }
