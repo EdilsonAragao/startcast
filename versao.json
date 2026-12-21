@@ -1,9 +1,9 @@
 {
- "version": "1.3.5",
- "build": 128,
+ "version": "1.3.6",
+ "build": 129,
  "pak": "https://github.com/EdilsonAragao/startcast/raw/HEAD/app.pak",
- "notes": "Artista: não repete o mesmo cantor perto (lê o artista do nome ou da etiqueta do MP3). Decks: o deck que tocou recarrega na hora.",
+ "notes": "Rodízio de pastas com botão próprio; Manutenção dos Relatórios legível; relógio 24h ou AM/PM pelo botão direito.",
  "exeBuild": 10,
  "setup": "https://github.com/EdilsonAragao/startcast/raw/HEAD/StartCast_Instalador.exe",
- "setupSig": "0731ad71df34e7428c994d18e51579a6e664036a542ed3a89b1e3be8aafe2a55ce159f8a4e5b18a43baee766796ebf6e53f20bf009e4ab9d51aa7d60a1c3bd09"
+ "setupSig": "6a5a0a8bc21edcddbb863929ce44b55b9b75e953608b3108b956c4d09c43eda331541026b6553553105ea477c57c66ef6406bd8daf754bcd2b14aac28cf7100a"
 }
