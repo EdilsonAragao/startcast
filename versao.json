@@ -1,9 +1,9 @@
 {
- "version": "1.3.8",
- "build": 131,
+ "version": "1.4.0",
+ "build": 132,
  "pak": "https://github.com/EdilsonAragao/startcast/raw/HEAD/app.pak",
- "notes": "Programação Musical: a pasta do computador entra como uma linha só (pasta), não música por música.",
+ "notes": "Janela de Gerenciamento com visual de programa clássico (sem emojis, cantos retos, letra do Windows).",
  "exeBuild": 10,
  "setup": "https://github.com/EdilsonAragao/startcast/raw/HEAD/StartCast_Instalador.exe",
- "setupSig": "954ccdbda034c6ec594ba909f3f619ca3def637482717c56bb4fe2bd89c5375e77ad965c1cd610694943d153f2e0803478c4be3c0c9aed3fc1dd36e6f743bd03"
+ "setupSig": "245faff9a02ca349931a0ed404a4ef0d15e74614121acc4b00dfc5995f39c19f8ab4e66905f9d50f622ef9c8350ac9566ac79b638b8029d8b42aa300614ed606"
 }
