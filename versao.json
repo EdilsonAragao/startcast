@@ -1,9 +1,9 @@
 {
- "version": "1.4.0",
- "build": 132,
+ "version": "1.4.1",
+ "build": 133,
  "pak": "https://github.com/EdilsonAragao/startcast/raw/HEAD/app.pak",
- "notes": "Janela de Gerenciamento com visual de programa clássico (sem emojis, cantos retos, letra do Windows).",
+ "notes": "Configurações de pastas em cinza; nomes do menu mais brancos; presets do DSP bem visíveis.",
  "exeBuild": 10,
  "setup": "https://github.com/EdilsonAragao/startcast/raw/HEAD/StartCast_Instalador.exe",
- "setupSig": "245faff9a02ca349931a0ed404a4ef0d15e74614121acc4b00dfc5995f39c19f8ab4e66905f9d50f622ef9c8350ac9566ac79b638b8029d8b42aa300614ed606"
+ "setupSig": "165f9deb72a758164dd94bde6e90f1565e3bae2e7a2697699cf5ad2fc55238d5634c8ad1abaccc78bb03f9a63008bc0438b24b0b7ded4f5f0ec9f78d0aeec904"
 }
