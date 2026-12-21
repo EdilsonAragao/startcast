@@ -1,9 +1,9 @@
 {
- "version": "1.4.1",
- "build": 133,
+ "version": "1.4.2",
+ "build": 134,
  "pak": "https://github.com/EdilsonAragao/startcast/raw/HEAD/app.pak",
- "notes": "Configurações de pastas em cinza; nomes do menu mais brancos; presets do DSP bem visíveis.",
+ "notes": "Configurações de pastas (a janela de verdade) em cinza.",
  "exeBuild": 10,
  "setup": "https://github.com/EdilsonAragao/startcast/raw/HEAD/StartCast_Instalador.exe",
- "setupSig": "165f9deb72a758164dd94bde6e90f1565e3bae2e7a2697699cf5ad2fc55238d5634c8ad1abaccc78bb03f9a63008bc0438b24b0b7ded4f5f0ec9f78d0aeec904"
+ "setupSig": "0ff3e663895c243b3280d90ddef89a329e182c39b198b573d1d40ce950a29defa0b0ce5fac16fbd9f7a0dcb5dbe44bab9448bc6e030c6521e5d6a44434ab800f"
 }
